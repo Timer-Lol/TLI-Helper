@@ -144,7 +144,7 @@ Arcana's points in this test: purple chest 1, gold 4, red 10, rainbow 25.
 | Arcana | Collected chests | 378 of 379 |
 | Arcana | The tile a move lands on | 140 of 141 |
 
-**What these numbers don't say.** The first table is simulated play, so your own runs will vary, and a rule the simulator has wrong would shift it. Vorax's simulator reproduces 63% of 19,606 real rounds from recorded runs; with perfect rules, luck alone would leave that at about 88%.
+**What these numbers don't say.** The first table is simulated play, so your own runs will vary, and a rule the simulator has wrong would shift it. Vorax gets the strictest check: given 1,000 tries at a recorded round, does the simulator land on *exactly* the board the game produced? Rounds are random, so even perfect rules would manage only about 87%. It manages 73% on cleanly read recordings (63% of all 19,606, misread ones included). The gap that's left isn't explained yet.
 
 </details>
 
