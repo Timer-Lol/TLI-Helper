@@ -8,6 +8,14 @@ Fan-made tool, not affiliated with or endorsed by the game's makers. It only rea
 
 *Tartarus card at 100 % scale over the game: the advice, its alternatives, the click marker on the target cell, and the collapsed bar.*
 
+![TLI Helper's control window: the card live on the left, every setting in tabs, minigame scores and the update button](screenshots/control-window.png)
+
+*The control window of the current build (1.0.5): the card live on the left, every setting in tabs, your minigame scores and the update button.*
+
+![The TLI Helper card when no minigame is open](screenshots/card-idle.png)
+
+*The card when no minigame is open.*
+
 ## Download
 
 **[Latest release →](https://github.com/Timer-Lol/TLI-Helper/releases/latest)** — grab `tli-helper.exe` (the `READ-ME-FIRST.txt` in the release has the same guide as below).
