@@ -16,9 +16,7 @@ One file, nothing to install.
 
 [Quick start](#quick-start) · [What it does](#what-it-does) · [Hotkeys](#hotkeys) · [Troubleshooting](#troubleshooting) · [Report a bug](#report-a-bug) · [Privacy](#what-it-reads-and-sends)
 
-<img src="screenshots/tartarus-preview.png" width="820" alt="Tartarus with the helper's card over the game: Go to Cell 9, two alternatives with their scores, and a ring marking Cell 9 on the board">
-
-<sub>Tartarus: the advised move, what the alternatives are worth, and a marker on the cell to click. The thin bar is the same card collapsed.</sub>
+<img src="screenshots/helper-window.png" width="640" alt="TLI Helper's window during Vorax: the advised instrument with its alternatives and your minigame scores on the left, settings in tabs on the right">
 
 </div>
 
@@ -55,6 +53,10 @@ It only advises. You make every click yourself.
 - Reads the board, works out the best move and marks it.
 - **Thinking** (Tartarus tab): **Quick** (default), **Normal** or **Deep**. More thinking is a little better and slower.
 - When several Warden's Treasures come in a row, give the board a moment between picks.
+
+<img src="screenshots/tartarus-card.png" width="480" alt="The Tartarus card: Go to Cell 9 with two alternatives and their scores, the same card collapsed to a thin bar, and a ring marking Cell 9 on the board">
+
+<sub>The card, the same card collapsed to a thin bar, and the marker on the cell to click.</sub>
 
 </details>
 
@@ -104,7 +106,7 @@ A separate app just for Arcana, with its own window and a **Practice** mode that
 
 ## The card and the control window
 
-<img src="screenshots/control-window.png" width="560" alt="The control window: a live copy of the card and minigame scores on the left, the settings in tabs on the right">
+<img src="screenshots/vorax-card.png" width="324" alt="The card during Vorax: the best move, its alternatives, and the log, game and reader lights">
 
 **The card** sits top-right. Drag it anywhere, and use `Ctrl` + mouse wheel over it to change its opacity.
 
