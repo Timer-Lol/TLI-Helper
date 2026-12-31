@@ -4,6 +4,10 @@ A single overlay for **Torchlight: Infinite** minigames — **Tartarus**, **Vora
 
 Fan-made tool, not affiliated with or endorsed by the game's makers. It only reads the game window and `UE_game.log` — it never clicks, types, reads game memory or touches game files.
 
+![The Tartarus card over the game: "Go to Cell 9" with its alternatives, the click marker on Cell 9, and the collapsed bar below](screenshots/tartarus-preview.png)
+
+*Tartarus card at 100 % scale over the game: the advice, its alternatives, the click marker on the target cell, and the collapsed bar.*
+
 ## Download
 
 **[Latest release →](https://github.com/Timer-Lol/TLI-Helper/releases/latest)** — grab `tli-helper.exe` (the `READ-ME-FIRST.txt` in the release has the same guide as below).
@@ -88,3 +92,7 @@ The card sits top-right; drag it anywhere. `Ctrl` + mouse wheel over it changes 
 - **The card never reads the screen** — play in borderless or windowed mode, not exclusive fullscreen.
 - **SmartScreen / antivirus warning** — the exe is new and unsigned; pick **More info → Run anyway**. Some antivirus tools flag it because it captures the game window and listens for hotkeys.
 - **A misread, odd advice or a marker in the wrong place** — press `Ctrl+Alt+J`, then `Ctrl+Alt+C` → **Report** tab, describe what went wrong and press **Send report** (or **Save as file** and share the zip).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
