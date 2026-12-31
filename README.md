@@ -4,7 +4,7 @@
 
 **The best next move for Torchlight: Infinite's minigames, shown right over the game.**
 
-One overlay for **Tartarus**, **Vorax (Surgical Preparation)** and **Arcana (the tarot board)**.<br>
+One overlay for **Tartarus**, **Vorax (Surgical Preparation)**, **Arcana (the tarot board)** and **Mistville**.<br>
 Open a minigame and the card switches to it by itself.
 
 [![Latest release](https://img.shields.io/github/v/release/Timer-Lol/TLI-Helper?label=release&color=e8702a)](https://github.com/Timer-Lol/TLI-Helper/releases/latest)
@@ -44,6 +44,7 @@ The three lights at the bottom of the card tell you it's working:
 | **Tartarus** | The best cell to open, the alternatives with their expected Chromatics, and a marker on the board |
 | **Vorax** | The card to play and where, aimed at the score you set, with your instruments tracked |
 | **Arcana** | The tile to move to or the card to play, marked on the board, worked out again after every move |
+| **Mistville** | The Cell to click, marked on the board, what to take, buy or upgrade, and your odds of finishing the run |
 
 It only advises. You make every click yourself.
 
@@ -81,6 +82,19 @@ It only advises. You make every click yourself.
 
 </details>
 
+<details>
+<summary><b>Mistville</b></summary>
+
+- Follows the whole run from the game's log, so nothing has to be read from the screen.
+- Says which Cell to click and why, what to pick, buy or upgrade, and which Bad Omen Stele to remove.
+- On the last days it plays every move out to the end before it answers, for up to two seconds. A first answer shows right away.
+- **Started it in the middle of a run?** It looks for the run's beginning in the log, also from before a game restart.
+- **Frame beside the Cell it means?** Move or resize it on the **Mistville** tab.
+
+<img src="screenshots/mistville-card.png" width="324" alt="The Mistville card at an open Trader: the day, Sanity and Coins at the top, Buy Scavenger's Boots for 40 Coins, and which of the other offers to skip">
+
+</details>
+
 ### Arcana over the game
 
 <img src="screenshots/arcana-go.jpg" width="820" alt="An Arcana board with every tile numbered: GO on tile 27, USE DIE on the refill die, YOUR PIECE outlined in cyan, and the lining-up card on the left">
@@ -110,14 +124,18 @@ The rules, items and odds come from the game's own data files wherever they hold
 
 <img src="screenshots/thinking-ahead.png" width="680" alt="Bar charts from simulated runs. Tartarus: 5.6 Chromatics a run without look-ahead, 7.1 with it. Vorax: 35% of runs reach 860,000 without look-ahead, 61% on Thorough. Arcana: 37 chest points a board on Quick, 43 on Normal, 48 on Deep.">
 
+In Mistville, what you bring along changes your odds a lot:
+
+<img src="screenshots/mistville-supplies.png" width="680" alt="Bar chart of simulated Mistville runs that finish day 15: no supplies 46%, Lunch Box 52%, Relic Pouch 56%, both supplies 62%.">
+
 What it reads and predicts is also compared with what really happened in the game.
 
-<img src="screenshots/real-game-checks.png" width="680" alt="Bar charts of how often it was right on real runs. Vorax: which step it is 100%, cards on offer 95%, instruments held 97%. Arcana: tiles it was sure of 98%, chests 99.7%, where a move lands 99.3%.">
+<img src="screenshots/real-game-checks.png" width="680" alt="Bar charts of how often it was right on real runs. Vorax: which step it is 100%, cards on offer 95%, instruments held 97%. Arcana: tiles it was sure of 98%, chests 99.7%, where a move lands 99.3%. Mistville: moves the rules explain 98%.">
 
 <details>
 <summary><b>The full numbers</b></summary>
 
-**Simulated runs.** ± is the margin of error. Players in the same group got the same boards.
+**Simulated runs.** ± is the margin of error. In Tartarus, Vorax and Arcana, all players got the same boards.
 
 | Minigame | Player | Result | Runs |
 |---|---|---|---|
@@ -130,8 +148,12 @@ What it reads and predicts is also compared with what really happened in the gam
 | Arcana | Quick | 37.4 points, a rainbow chest on 46% of boards | 5,845 |
 | Arcana | Normal | 43.3 points, a rainbow chest on 53% of boards | 5,845 |
 | Arcana | Deep | **47.9** points, a rainbow chest on 58% of boards | 5,845 |
+| Mistville | No supplies | 46.1% finish day 15 (54.7% with a level 5 pet) | 10,000 |
+| Mistville | Lunch Box | 51.7% (60.6%) | 10,000 |
+| Mistville | Relic Pouch | 55.6% (63.5%) | 10,000 |
+| Mistville | Both supplies | **61.5%** (69.1%) | 10,000 |
 
-Arcana's points in this test: purple chest 1, gold 4, red 10, rainbow 25.
+Arcana's points in this test: purple chest 1, gold 4, red 10, rainbow 25. Mistville's runs were played without the last days' play-outs.
 
 **Against the real game.**
 
@@ -143,6 +165,7 @@ Arcana's points in this test: purple chest 1, gold 4, red 10, rainbow 25.
 | Arcana | Tiles the reader was sure of | 274 of 280 |
 | Arcana | Collected chests | 378 of 379 |
 | Arcana | The tile a move lands on | 140 of 141 |
+| Mistville | Recorded moves the rules can explain | 3,353 of 3,427 |
 
 **What these numbers don't say.** The first table is simulated play, so your own runs will vary, and a rule the simulator has wrong would shift it. Vorax gets the strictest check: given 1,000 tries at a recorded round, does the simulator land on *exactly* the board the game produced? Rounds are random, so even perfect rules would manage only about 87%. It manages 73% on cleanly read recordings (63% of all 19,606, misread ones included). The gap that's left isn't explained yet.
 
@@ -161,7 +184,7 @@ Arcana's points in this test: purple chest 1, gold 4, red 10, rainbow 25.
 | `–` | collapses the card to a thin bar |
 | `×` | quits the helper |
 
-**The control window** (`Ctrl+Alt+C`) holds every everyday setting, in tabs: General, Tartarus, Vorax, Arcana, Board, Hotkeys and Report. Changes apply and save as you make them. Closing the window only hides it.
+**The control window** (`Ctrl+Alt+C`) holds every everyday setting, in tabs: General, Tartarus, Vorax, Arcana, Board, Mistville, Hotkeys and Report. Changes apply and save as you make them. Closing the window only hides it.
 
 ## Hotkeys
 
