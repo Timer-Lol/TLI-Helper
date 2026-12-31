@@ -79,6 +79,29 @@ It only advises. You make every click yourself.
 
 </details>
 
+### Arcana over the game
+
+<img src="screenshots/arcana-go.jpg" width="820" alt="An Arcana board with every tile numbered: GO on tile 27, USE DIE on the refill die, YOUR PIECE outlined in cyan, and the lining-up card on the left">
+
+<sub>**GO** marks the tile to move to and **USE DIE** says how to get there. Your piece is outlined in cyan, and the card on the left helps you line up a board you joined midway.</sub>
+
+<img src="screenshots/arcana-play.jpg" width="820" alt="Later on an Arcana board: PLAY over the upgrade card to use, with the tile numbers and gold outlines on the board">
+
+<sub>Later in a board: **PLAY** marks the card to use. A number in a gold circle is a tile that hasn't been read yet.</sub>
+
+These two pictures were taken with the standalone [Arcana Helper](https://github.com/Timer-Lol/Arcana-Helper). TLI Helper draws the same marks, with its own card beside them.
+
+<details>
+<summary><b>See the standalone Arcana Helper</b></summary>
+
+A separate app just for Arcana, with its own window and a **Practice** mode that plays random boards without the game. You don't need it to use TLI Helper.
+
+<img src="screenshots/arcana-helper-app.jpg" width="820" alt="The standalone Arcana Helper in Practice: the board on the left, life, refill die and hand on the right, and the best move below">
+
+[Get Arcana Helper](https://github.com/Timer-Lol/Arcana-Helper/releases/latest)
+
+</details>
+
 ## The card and the control window
 
 <img src="screenshots/control-window.png" width="560" alt="The control window: a live copy of the card and minigame scores on the left, the settings in tabs on the right">
