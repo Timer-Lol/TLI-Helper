@@ -4,15 +4,15 @@ A single overlay for **Torchlight: Infinite** minigames — **Tartarus**, **Vora
 
 Fan-made tool, not affiliated with or endorsed by the game's makers. It only reads the game window and `UE_game.log` — it never clicks, types, reads game memory or touches game files.
 
-![The Tartarus card over the game: "Go to Cell 9" with its alternatives, the click marker on Cell 9, and the collapsed bar below](screenshots/tartarus-preview.png)
+<img src="screenshots/tartarus-preview.png" width="640" alt="The Tartarus card over the game: Go to Cell 9 with its alternatives, the click marker on Cell 9, and the collapsed bar below">
 
 *Tartarus card at 100 % scale over the game: the advice, its alternatives, the click marker on the target cell, and the collapsed bar.*
 
-![TLI Helper's control window: the card live on the left, every setting in tabs, minigame scores and the update button](screenshots/control-window.png)
+<img src="screenshots/control-window.png" width="440" alt="TLI Helper's control window: the card live on the left, every setting in tabs, minigame scores and the update button">
 
 *The control window of the current build (1.0.5): the card live on the left, every setting in tabs, your minigame scores and the update button.*
 
-![The TLI Helper card when no minigame is open](screenshots/card-idle.png)
+<img src="screenshots/card-idle.png" width="300" alt="The TLI Helper card when no minigame is open">
 
 *The card when no minigame is open.*
 
