@@ -14,7 +14,7 @@ Open a minigame and the card switches to it by itself.
 
 One file, nothing to install.
 
-[Quick start](#quick-start) · [What it does](#what-it-does) · [Hotkeys](#hotkeys) · [Troubleshooting](#troubleshooting) · [Report a bug](#report-a-bug) · [Privacy](#what-it-reads-and-sends)
+[Quick start](#quick-start) · [What it does](#what-it-does) · [How it's tested](#how-its-tested) · [Hotkeys](#hotkeys) · [Troubleshooting](#troubleshooting) · [Report a bug](#report-a-bug) · [Privacy](#what-it-reads-and-sends)
 
 <img src="screenshots/helper-window.png" width="640" alt="TLI Helper's window during Vorax: the advised instrument with its alternatives and your minigame scores on the left, settings in tabs on the right">
 
@@ -101,6 +101,50 @@ A separate app just for Arcana, with its own window and a **Practice** mode that
 <img src="screenshots/arcana-helper-app.jpg" width="820" alt="The standalone Arcana Helper in Practice: the board on the left, life, refill die and hand on the right, and the best move below">
 
 [Get Arcana Helper](https://github.com/Timer-Lol/Arcana-Helper/releases/latest)
+
+</details>
+
+## How it's tested
+
+The rules, items and odds come from the game's own data files wherever they hold them, and from recorded runs where they don't. Each minigame is rebuilt from that as a simulator, and the solver plays full runs in it, thousands of them in the bigger tests.
+
+<img src="screenshots/thinking-ahead.png" width="680" alt="Bar charts from simulated runs. Tartarus: 5.6 Chromatics a run without look-ahead, 7.1 with it. Vorax: 35% of runs reach 860,000 without look-ahead, 61% on Thorough. Arcana: 37 chest points a board on Quick, 43 on Normal, 48 on Deep.">
+
+What it reads and predicts is also compared with what really happened in the game.
+
+<img src="screenshots/real-game-checks.png" width="680" alt="Bar charts of how often it was right on real runs. Vorax: which step it is 100%, cards on offer 95%, instruments held 97%. Arcana: tiles it was sure of 98%, chests 99.7%, where a move lands 99.3%.">
+
+<details>
+<summary><b>The full numbers</b></summary>
+
+**Simulated runs.** ± is the margin of error. Players in the same group got the same boards.
+
+| Minigame | Player | Result | Runs |
+|---|---|---|---|
+| Tartarus | No look-ahead | 5.63 Chromatics a run | 120 |
+| Tartarus | With look-ahead (960 play-outs a move) | **7.11 ±0.49** Chromatics a run | 120 |
+| Vorax | No look-ahead | 34.6% ±1.2 reach 860,000, median 670,000 | 5,784 |
+| Vorax | Fast | 60.9% reach 860,000, median 960,000 | 5,784 |
+| Vorax | Thorough (default) | **61.3% ±1.3** reach 860,000, median 960,000 | 5,784 |
+| Vorax | Deep | 61.5% ±1.3 reach 860,000, median 965,000 | 5,784 |
+| Arcana | Quick | 37.4 points, a rainbow chest on 46% of boards | 5,845 |
+| Arcana | Normal | 43.3 points, a rainbow chest on 53% of boards | 5,845 |
+| Arcana | Deep | **47.9** points, a rainbow chest on 58% of boards | 5,845 |
+
+Arcana's points in this test: purple chest 1, gold 4, red 10, rainbow 25.
+
+**Against the real game.**
+
+| Minigame | What was checked | Right |
+|---|---|---|
+| Vorax | Which step a picture shows | 245 of 245 |
+| Vorax | Each card on offer | 708 of 743 |
+| Vorax | Each instrument held | 340 of 352 |
+| Arcana | Tiles the reader was sure of | 274 of 280 |
+| Arcana | Collected chests | 378 of 379 |
+| Arcana | The tile a move lands on | 140 of 141 |
+
+**What these numbers don't say.** The first table is simulated play, so your own runs will vary, and a rule the simulator has wrong would shift it. Vorax's simulator reproduces 63% of 19,606 real rounds from recorded runs; with perfect rules, luck alone would leave that at about 88%.
 
 </details>
 
