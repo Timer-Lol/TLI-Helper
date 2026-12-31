@@ -1,106 +1,200 @@
+<div align="center">
+
 # TLI Helper
 
-A single overlay for **Torchlight: Infinite** minigames — **Tartarus**, **Vorax (Surgical Preparation)** and **Arcana** (the tarot board). It follows the game's log, switches to whichever minigame you open on its own, reads the screen and shows the best move with a click marker.
+**The best next move for Torchlight: Infinite's minigames, shown right over the game.**
 
-Fan-made tool, not affiliated with or endorsed by the game's makers. It only reads the game window and `UE_game.log` — it never clicks, types, reads game memory or touches game files.
+One overlay for **Tartarus**, **Vorax (Surgical Preparation)** and **Arcana (the tarot board)**.<br>
+Open a minigame and the card switches to it by itself.
 
-<img src="screenshots/tartarus-preview.png" width="640" alt="The Tartarus card over the game: Go to Cell 9 with its alternatives, the click marker on Cell 9, and the collapsed bar below">
+[![Latest release](https://img.shields.io/github/v/release/Timer-Lol/TLI-Helper?label=release&color=e8702a)](https://github.com/Timer-Lol/TLI-Helper/releases/latest)
+![Windows 10 and 11, 64-bit](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-2b6cb0)
 
-*Tartarus card at 100 % scale over the game: the advice, its alternatives, the click marker on the target cell, and the collapsed bar.*
+### [⬇ Download tli-helper.exe](https://github.com/Timer-Lol/TLI-Helper/releases/latest/download/tli-helper.exe)
 
-<img src="screenshots/control-window.png" width="440" alt="TLI Helper's control window: the card live on the left, every setting in tabs, minigame scores and the update button">
+One file, nothing to install.
 
-*The control window of the current build (1.0.5): the card live on the left, every setting in tabs, your minigame scores and the update button.*
+[Quick start](#quick-start) · [What it does](#what-it-does) · [Hotkeys](#hotkeys) · [Troubleshooting](#troubleshooting) · [Report a bug](#report-a-bug) · [Privacy](#what-it-reads-and-sends)
 
-<img src="screenshots/card-idle.png" width="300" alt="The TLI Helper card when no minigame is open">
+<img src="screenshots/tartarus-preview.png" width="820" alt="Tartarus with the helper's card over the game: Go to Cell 9, two alternatives with their scores, and a ring marking Cell 9 on the board">
 
-*The card when no minigame is open.*
+<sub>Tartarus: the advised move, what the alternatives are worth, and a marker on the cell to click. The thin bar is the same card collapsed.</sub>
 
-## Download
-
-**[Latest release →](https://github.com/Timer-Lol/TLI-Helper/releases/latest)** — grab `tli-helper.exe` (the `READ-ME-FIRST.txt` in the release has the same guide as below).
-
-- One Windows executable, nothing to install (Windows 10/11, 64-bit).
-- Not code-signed: SmartScreen may say *"Windows protected your PC"* → **More info** → **Run anyway**.
-- Windows 10 2004 or newer is needed for the click-through board marks over Arcana.
-- The helper updates itself: at start it checks this repo's latest release and downloads a newer `tli-helper.exe` next to itself (on by default).
+</div>
 
 ## Quick start
 
-1. In the game: **Esc → Account Related → Enable Log**, then log in again.
-2. Play in **borderless or windowed** mode (exclusive fullscreen can't be captured).
-3. Run `tli-helper.exe` and open a minigame. The card switches to it by itself and shows the advice whenever there is a choice on screen.
+1. **Turn on the game's log, once.** In the game: **Esc → Account Related → Enable Log**, then log in again.
+2. **Play in borderless or windowed mode.** Exclusive fullscreen can't be captured.
+3. **Run [`tli-helper.exe`](https://github.com/Timer-Lol/TLI-Helper/releases/latest/download/tli-helper.exe)** and open a minigame.
 
-The card sits top-right; drag it anywhere. `Ctrl` + mouse wheel over it changes its opacity. Its `×` quits, `–` collapses it to a thin bar, `≡` opens the control window, the circular arrow reads the screen now.
+The three lights at the bottom of the card tell you it's working:
 
-## Features
-
-### One overlay, all minigames
-- Follows the game log's season tags: `S16` → **Tartarus**, `S13` → **Vorax**, `S9` → **Arcana**. No picking a helper.
-- The card re-themes for the active minigame (ember TARTARUS, green VORAX, gold ARCANA).
-- Reads the log from the top, so a minigame already open is picked up at once.
-
-### Tartarus
-- Full helper: screen reader, solver, advice and click marker.
-- Thinking depth (playouts): 9,600 default (Standard); 24,000 Better; 48,000 Best.
-
-### Vorax (Surgical Preparation)
-- Screen reader, instrument tracking, solver and click marker.
-- Solver speeds: Fast / Thorough / Deep, plus race builds (`pest`, `boneSentry`, `agito`, `aemberon`; add `-only` to always take that build's instruments).
-- Default score goal 860,000 (up to 1,100,000); answer time limit 1,000 ms by default.
-
-### Arcana (tarot board)
-- Board tracked from the game log and screen pictures; next move 0.15 s after the last change.
-- Live marks over the game: every tile's number, **GO** on the tile to move to, tiles not read yet, a frame round the card to play or the refill die, gold board outlines with **YOUR PIECE** in cyan, mid-round and alignment banners.
-- **Board map** (`Ctrl+Alt+F`, or **Fix** on the card's "your tile" row): every tile in its colour; tap a tile, your life, the die, a chest or a hand card to correct it — the move is worked out again. The control window's **Board** tab shows the same map.
-- Boards opened mid-way: `Ctrl+Alt+↑` / `Ctrl+Alt+↓` move YOUR PIECE's outline, `Ctrl+Alt+Enter` says it is on your tile.
-- Icon guide, card guide, a lining-up card when the board isn't aligned, and the report tip.
-- Solver settings in `settings.ini`: objective, target, rollouts, fog, smart, save-upgrades, death-loses, rarity points.
-
-### Overlay and control window
-- **Control window** (`Ctrl+Alt+C` or `≡`): live card preview, **Read now**, **Bug report**, **Hide card**; tabs General, Tartarus, Vorax, Arcana, Hotkeys and Report. Every setting applies at once and saves as you change it.
-- Hotkeys rebindable: click one, press the new keys.
-- Click marker: frame (`box`) or `ring`, 5 colours, 3 sizes.
-- Status lights: log found / window captured / picture read.
-- `Ctrl+Alt+S`: include the overlay in screenshots and recordings, or keep it out (on by default).
-- Optional local browser control page (`web_page = true` in `settings.ini`, `http://127.0.0.1:51789`, localhost only).
-
-### Bug reports
-- `Ctrl+Alt+J` captures the moment in memory (game captures, the last frames, scrubbed logs, state); the control window's **Report** tab takes a note and sends one zip, or **Save as file** puts it in Downloads.
-- Text is scrubbed of user names, paths, e-mails, IPs and long IDs; pictures are of the game window only.
-
-### Automatic updates
-- At start the helper checks this repo's **latest release** (on by default) and downloads a newer `tli-helper.exe` next to itself.
-- The new version runs from the next start; **Restart to update** on the control window does it at once, and **Check for updates** checks now.
-
-## Hotkeys (all rebindable)
-
-| Default | Action |
+| Light | Green means |
 |---|---|
-| `Ctrl+Alt+O` | Show / hide the overlay |
+| **log** | the game's log was found |
+| **game** | the game window can be captured |
+| **reader** | the last picture was read |
+
+> [!NOTE]
+> The exe isn't code-signed, so Windows may say *"Windows protected your PC"*. Click **More info → Run anyway**. Only download it from this page.
+
+## What it does
+
+| Minigame | What you get |
+|---|---|
+| **Tartarus** | The best cell to open, the alternatives with their expected Chromatics, and a marker on the board |
+| **Vorax** | The card to play and where, aimed at the score you set, with your instruments tracked |
+| **Arcana** | The tile to move to or the card to play, marked on the board, worked out again after every move |
+
+It only advises. You make every click yourself.
+
+<details>
+<summary><b>Tartarus</b></summary>
+
+- Reads the board, works out the best move and marks it.
+- **Thinking** (Tartarus tab): **Quick** (default), **Normal** or **Deep**. More thinking is a little better and slower.
+- When several Warden's Treasures come in a row, give the board a moment between picks.
+
+</details>
+
+<details>
+<summary><b>Vorax (Surgical Preparation)</b></summary>
+
+- Reads your hand and the board, and follows your instruments.
+- **Score to aim for:** 860,000 by default, up to 1,100,000.
+- **Thinking:** **Fast**, **Thorough** (default) or **Deep**.
+- **Race build:** Pest, Bone Sentry, Agito or Aemberon. Choose whether to prefer that build's instruments or always take them.
+
+</details>
+
+<details>
+<summary><b>Arcana (the tarot board)</b></summary>
+
+- Marks drawn over the game: every tile's number, **GO** on the tile to move to, a frame around the card or refill die to play, and the tiles it hasn't read yet.
+- **Something misread?** Press `Ctrl+Alt+F` (or **Fix** on the card) for the board map. Tap a tile, your life, the die, a chest or a card, say what it really is, and the move is worked out again.
+- **Opened a board that's already under way?** Move the YOUR PIECE outline to your tile with `Ctrl+Alt+↑` / `Ctrl+Alt+↓`, then press `Ctrl+Alt+Enter`.
+- An icon guide (`Ctrl+Alt+L`) and a card guide (`Ctrl+Alt+K`).
+- The marks need Windows 10 version 2004 or newer.
+
+</details>
+
+## The card and the control window
+
+<img src="screenshots/control-window.png" width="560" alt="The control window: a live copy of the card and minigame scores on the left, the settings in tabs on the right">
+
+**The card** sits top-right. Drag it anywhere, and use `Ctrl` + mouse wheel over it to change its opacity.
+
+| Button | Does |
+|---|---|
+| ↻ | reads the screen now |
+| `≡` | opens the control window |
+| `–` | collapses the card to a thin bar |
+| `×` | quits the helper |
+
+**The control window** (`Ctrl+Alt+C`) holds every everyday setting, in tabs: General, Tartarus, Vorax, Arcana, Board, Hotkeys and Report. Changes apply and save as you make them. Closing the window only hides it.
+
+## Hotkeys
+
+Change any of them on the **Hotkeys** tab: click one, then press the new keys.
+
+| Keys | Action |
+|---|---|
+| `Ctrl+Alt+O` | Show or hide the card |
 | `Ctrl+Alt+R` | Read the screen now |
-| `Ctrl+Alt+M` | Click marker on / off |
-| `Ctrl+Alt+C` | Control window |
+| `Ctrl+Alt+M` | Click marker on or off |
+| `Ctrl+Alt+C` | Open the control window |
 | `Ctrl+Alt+J` | Capture a bug report |
-| `Ctrl+Alt+S` | Show overlay in screenshots / recordings |
-| `Ctrl+Alt+↑` / `Ctrl+Alt+↓` | Arcana: move YOUR PIECE outline |
-| `Ctrl+Alt+Enter` | Arcana: my piece is on this tile |
-| `Ctrl+Alt+B` | Arcana: board outlines |
-| `Ctrl+Alt+L` / `Ctrl+Alt+K` | Arcana: icon guide / card guide |
-| `Ctrl+Alt+N` | Arcana: every tile's number |
-| `Ctrl+Alt+F` | Arcana: board map (fix misreads) |
+| `Ctrl+Alt+S` | Show the card in screenshots and recordings, or keep it out |
 
-## Settings
+<details>
+<summary><b>Arcana hotkeys</b></summary>
 
-`%APPDATA%\TLIHelper\settings.ini`, written on exit. On first start it imports the Tartarus Helper's settings if present. Every key is listed in the control window's tabs and in the `settings.ini` comments.
+| Keys | Action |
+|---|---|
+| `Ctrl+Alt+F` | Board map: fix a misread |
+| `Ctrl+Alt+↑` / `Ctrl+Alt+↓` | Move the YOUR PIECE outline a tile |
+| `Ctrl+Alt+Enter` | "My piece is on this tile" |
+| `Ctrl+Alt+N` | Every tile's number |
+| `Ctrl+Alt+B` | Board outlines |
+| `Ctrl+Alt+L` | Icon guide |
+| `Ctrl+Alt+K` | Card guide |
+
+</details>
 
 ## Troubleshooting
 
-- **Card says the log isn't found** — turn the log on: Esc → Account Related → Enable Log, then log in again.
-- **The card never reads the screen** — play in borderless or windowed mode, not exclusive fullscreen.
-- **SmartScreen / antivirus warning** — the exe is new and unsigned; pick **More info → Run anyway**. Some antivirus tools flag it because it captures the game window and listens for hotkeys.
-- **A misread, odd advice or a marker in the wrong place** — press `Ctrl+Alt+J`, then `Ctrl+Alt+C` → **Report** tab, describe what went wrong and press **Send report** (or **Save as file** and share the zip).
+| Problem | Fix |
+|---|---|
+| **The log light isn't green** | Turn the log on (**Esc → Account Related → Enable Log**) and log in again. Still not found? Pick `UE_game.log` yourself with **General → Browse…**, then restart the helper. |
+| **The card never reads the screen** | Switch the game to borderless or windowed mode. |
+| **The card disappeared** | By default it shows only while the game is in front. Click the game, or press `Ctrl+Alt+O`. |
+| **A hotkey does nothing** | Another program may be using it. Set a different one on the **Hotkeys** tab. |
+| **Windows or antivirus warns about the exe** | It's unsigned, captures the game window and listens for hotkeys, which some antivirus programs flag. |
+| **The advice or a marker looks wrong** | [Send a bug report](#report-a-bug) while it's on screen. |
 
-## License
+## Report a bug
 
-MIT — see [LICENSE](LICENSE).
+The helper can send everything needed to find the problem:
+
+1. Press `Ctrl+Alt+J` **while the problem is on screen**. That moment is captured.
+2. Open the control window (`Ctrl+Alt+C`) and go to the **Report** tab.
+3. Say in a line what went wrong and press **Send report**.
+
+If sending fails, the report is saved as a zip in your Downloads folder instead.
+
+For ideas, or if the helper won't start at all, [open an issue](https://github.com/Timer-Lol/TLI-Helper/issues/new/choose).
+
+## What it reads and sends
+
+**Reads:** pictures of the game window, and the game's log (`UE_game.log`).
+
+**Never:** clicks, types, reads the game's memory or changes the game's files.
+
+**Goes online only for:**
+
+- **Updates.** At start it asks GitHub for a newer version and downloads it for the next start. Turn this off with **General → Get new versions by itself**.
+- **Bug reports,** and only when you press **Send report**. A report holds your note and name (if you gave one), pictures of the game window, the log's lines about the minigames, the helper's own timeline and its settings. Windows user and PC names, user folders, e-mail and IP addresses and long ID numbers are removed from the text the helper collects. Your note is sent as you wrote it, and the pictures show whatever is in the game window.
+
+## Questions
+
+<details>
+<summary><b>How do I update?</b></summary>
+
+You don't have to. A new version is downloaded when the helper starts and runs the next time you open it. **Restart to update** in the control window switches right away.
+
+</details>
+
+<details>
+<summary><b>Is this official? Can I get in trouble for using it?</b></summary>
+
+It's a fan-made tool, not affiliated with or endorsed by the game's makers. Nobody here can promise how they see it, so use it at your own judgement.
+
+</details>
+
+<details>
+<summary><b>Where are my settings?</b></summary>
+
+`%APPDATA%\TLIHelper\settings.ini`. A few extra options are only in that file, each with a comment. Quit the helper before editing it.
+
+</details>
+
+<details>
+<summary><b>How do I remove it?</b></summary>
+
+Quit the helper, then delete `tli-helper.exe` (and any `tli-helper.exe.old` or `.new` beside it) and the `%APPDATA%\TLIHelper` folder.
+
+</details>
+
+<details>
+<summary><b>Where is the source code?</b></summary>
+
+This repo holds the releases and this guide. The source code isn't published here.
+
+</details>
+
+---
+
+<div align="center">
+<sub>Vibe coded by Timer · <a href="https://github.com/Timer-Lol/TLI-Helper/releases">All releases</a> · <a href="LICENSE">MIT license</a></sub>
+</div>

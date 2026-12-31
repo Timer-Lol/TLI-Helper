@@ -1,0 +1,40 @@
+name: Something is wrong
+description: The helper won't start, or you couldn't send a report from inside it
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Wrong advice, a misread or a misplaced marker?** The quickest way is inside the helper: press `Ctrl+Alt+J` while it's on screen, then **Send report** on the Report tab. It includes everything needed to find the problem.
+
+        This page is public. Don't attach a report zip here unless you're happy for anyone to see its game pictures.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options: [Starting the helper, Tartarus, Vorax, Arcana, Control window or settings, Updating, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Helper version
+      description: Shown in the control window's title bar.
+      placeholder: 1.0.5
+  - type: input
+    id: screen
+    attributes:
+      label: Windows version, game resolution and display mode
+      placeholder: Windows 11, 2560x1440, borderless
+  - type: input
+    id: receipt
+    attributes:
+      label: Report receipt
+      description: If you also sent a report from the helper, the receipt it showed.

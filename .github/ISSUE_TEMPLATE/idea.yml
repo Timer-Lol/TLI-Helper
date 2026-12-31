@@ -1,0 +1,11 @@
+name: Idea
+description: Something you'd like the helper to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Say which minigame it's for, and what it would help you do.
+    validations:
+      required: true
