@@ -18,6 +18,9 @@ Open a minigame and the card switches to it by itself.
 
 Pick the **Setup** file to install it (no admin rights needed), or the **portable** zip to run it from any folder.
 
+[![VirusTotal, setup 1.2.0: 0 of 70 scanners flagged it](https://img.shields.io/badge/VirusTotal%20%C2%B7%20Setup%201.2.0-0%20of%2070%20flagged-2ea44f?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/b1c2d5752fcd8c8aceb576bf3aa52077ef7f1259ac7ed719c70a800936ed30c8/detection)
+[![VirusTotal, portable zip 1.2.0: 0 of 68 scanners flagged it](https://img.shields.io/badge/VirusTotal%20%C2%B7%20Portable%201.2.0-0%20of%2068%20flagged-2ea44f?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/a39524330e3ddf2d8f27f081b8b56bb576add768c0f159db3b74229842b9dfb9/detection)
+
 [Quick start](#quick-start) · [What it does](#what-it-does) · [How it's tested](#how-its-tested) · [Hotkeys](#hotkeys) · [Troubleshooting](#troubleshooting) · [Report a bug](#report-a-bug) · [Privacy](#what-it-reads-and-sends) · [Credits](#credits)
 
 <img src="screenshots/helper-window.png" width="460" alt="TLI Helper's window during Mistville: what to buy from the Trader and your minigame scores on the left, settings in tabs on the right">
