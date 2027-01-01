@@ -44,7 +44,7 @@ The three lights at the bottom of the card tell you it's working:
 | **Tartarus** | The best cell to open, the alternatives with their expected Chromatics, and a marker on the board |
 | **Vorax** | The card to play and where, aimed at the score you set, with your instruments tracked |
 | **Arcana** | The tile to move to or the card to play, marked on the board, worked out again after every move |
-| **Mistville** | The Cell to click, marked on the board, what to take, buy or upgrade, and your odds of finishing the run |
+| **Mistville** | The next move in a banner above the board, the Cells framed and named, what to take, buy or upgrade, and your odds of finishing the run |
 
 It only advises. You make every click yourself.
 
@@ -86,10 +86,17 @@ It only advises. You make every click yourself.
 <summary><b>Mistville</b></summary>
 
 - Follows the whole run from the game's log, so nothing has to be read from the screen.
-- Says which Cell to click and why, what to pick, buy or upgrade, and which Bad Omen Stele to remove.
+- A banner above the board says what to do next: which Cell to click, what to pick, buy, eat or upgrade.
+- On the board, **yellow** is the Cell to click, **green** is still to use and **red** is a Bad Omen Stele to remove. Cells seen through the fog get their names, and the small numbers are the Cells planned after the yellow one.
+- The card closes to one line with the day, Sanity, Coins and your odds. Its **+** opens it.
 - On the last days it plays every move out to the end before it answers, for up to two seconds. A first answer shows right away.
 - **Started it in the middle of a run?** It looks for the run's beginning in the log, also from before a game restart.
-- **Frame beside the Cell it means?** Move or resize it on the **Mistville** tab.
+- **Frames beside the Cells they mean?** Move or resize them on the **Mistville** tab. You can switch each part off there too.
+- The banner and frames need Windows 10 version 2004 or newer. On older Windows the card says it all.
+
+<img src="screenshots/mistville-overlay.png" width="560" alt="The Mistville overlay on a recorded day 15, shown without the game behind it: the banner says Explore row 3, col 3 (Food), that Cell has a yellow frame with CLICK, a Cell still to use has a green frame, and the other Cells have their names and the order planned next">
+
+The card, opened at a Trader:
 
 <img src="screenshots/mistville-card.png" width="324" alt="The Mistville card at an open Trader: the day, Sanity and Coins at the top, Buy Scavenger's Boots for 40 Coins, and which of the other offers to skip">
 
