@@ -170,7 +170,7 @@ Arcana's points in this test: purple chest 1, gold 4, red 10, rainbow 25. Mistvi
 | Arcana | The tile a move lands on | 140 of 141 |
 | Mistville | Recorded moves the rules can explain | 3,353 of 3,427 |
 
-**What these numbers don't say.** The first table is simulated play, so your own runs will vary, and a rule the simulator has wrong would shift it. Vorax gets the strictest check: given 300 tries at a recorded round, does the simulator land on *exactly* the board the game produced? Rounds are random, so even perfect rules would manage only about 83%. Version 1.1.2 manages 78.5% on 11,143 cleanly read rounds (58.8% of all 19,732, misread ones included). Tracing the misses turned up one wrong rule, the order in which instruments set each other off. Fixing it gives 79.8%, and that fix isn't in a released version yet. It made no measurable difference to how often simulated runs reach 860,000.
+**What these numbers don't say.** The first table is simulated play, so your own runs will vary, and a rule the simulator has wrong would shift it. Vorax gets the strictest check: given 300 tries at a recorded round, does the simulator land on *exactly* the board the game produced? Rounds are random, so even perfect rules would manage only about 83%. Version 1.1.3 manages 79.8% on 11,143 cleanly read rounds. That is up from 78.5%, after one wrong rule was fixed: the order in which instruments set each other off. The fix made no measurable difference to how often simulated runs reach 860,000. The other 8,589 recorded rounds were misread or unclear, so they aren't counted.
 
 </details>
 
