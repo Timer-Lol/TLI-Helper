@@ -7,6 +7,10 @@
 One overlay for **Tartarus**, **Vorax (Surgical Preparation)**, **Arcana (the tarot board)** and **Mistville**.<br>
 Open a minigame and the card switches to it by itself.
 
+**Built on real game data.** The rates come from the game's own files, or from recorded runs where the files don't say, and are checked against what really happens in the game. [See the numbers](#how-its-tested).
+
+**It only advises.** You make every click yourself.
+
 [![Latest release](https://img.shields.io/github/v/release/Timer-Lol/TLI-Helper?label=release&color=e8702a)](https://github.com/Timer-Lol/TLI-Helper/releases/latest)
 ![Windows 10 and 11, 64-bit](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-2b6cb0)
 
@@ -45,10 +49,6 @@ The three lights at the bottom of the card tell you it's working:
 | **Vorax** | The card to play and where, aimed at the score you set, with your instruments tracked |
 | **Arcana** | The tile to move to or the card to play, marked on the board, worked out again after every move |
 | **Mistville** | The next move in a banner above the board, the Cells framed and named, what to take, buy or upgrade, and your odds of finishing the run |
-
-**Built on real game data.** The rates come from the game's own files, or from recorded runs where the files don't say, and are checked against what really happens in the game. [See the numbers](#how-its-tested).
-
-It only advises. You make every click yourself.
 
 **Light on your PC.** It's written in Rust. Over half an hour next to the game it used under 1% of the processor (Ryzen 7 7800X3D) and about 125 MB of memory. It only works harder for a moment while it looks for the best move.
 
