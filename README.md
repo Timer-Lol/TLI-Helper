@@ -20,7 +20,7 @@ One file, nothing to install.
 
 [Quick start](#quick-start) · [What it does](#what-it-does) · [How it's tested](#how-its-tested) · [Hotkeys](#hotkeys) · [Troubleshooting](#troubleshooting) · [Report a bug](#report-a-bug) · [Privacy](#what-it-reads-and-sends) · [Credits](#credits)
 
-<img src="screenshots/helper-window.png" width="640" alt="TLI Helper's window during Vorax: the advised instrument with its alternatives and your minigame scores on the left, settings in tabs on the right">
+<img src="screenshots/helper-window.png" width="640" alt="TLI Helper's window during Mistville: what to buy from the Trader and your minigame scores on the left, settings in tabs on the right">
 
 </div>
 
