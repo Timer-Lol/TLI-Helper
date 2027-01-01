@@ -129,7 +129,7 @@ The rules, items and odds come from the game's own data files wherever they hold
 
 In Mistville, what you bring along changes your odds a lot:
 
-<img src="screenshots/mistville-supplies.png" width="500" alt="Bar chart of simulated Mistville runs that finish day 15: no supplies 46%, Lunch Box 52%, Relic Pouch 56%, both supplies 62%.">
+<img src="screenshots/mistville-supplies.png" width="500" alt="Bar chart of simulated Mistville runs that finish day 15: no supplies 46.1% (54.7% with a level 5 pet), Lunch Box 51.7% (60.6%), Relic Pouch 55.6% (63.5%), both supplies 61.5% (69.1%).">
 
 What it reads and predicts is also compared with what really happened in the game. What it read from the screen was right at least 95% of the time in every check.
 
