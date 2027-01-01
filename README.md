@@ -14,9 +14,9 @@ Open a minigame and the card switches to it by itself.
 [![Latest release](https://img.shields.io/github/v/release/Timer-Lol/TLI-Helper?label=release&color=e8702a)](https://github.com/Timer-Lol/TLI-Helper/releases/latest)
 ![Windows 10 and 11, 64-bit](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-2b6cb0)
 
-### [⬇ Download tli-helper.exe](https://github.com/Timer-Lol/TLI-Helper/releases/latest/download/tli-helper.exe)
+### [⬇ Download TLI Helper](https://github.com/Timer-Lol/TLI-Helper/releases/latest)
 
-One file, nothing to install.
+Pick the **Setup** file to install it (no admin rights needed), or the **portable** zip to run it from any folder.
 
 [Quick start](#quick-start) · [What it does](#what-it-does) · [How it's tested](#how-its-tested) · [Hotkeys](#hotkeys) · [Troubleshooting](#troubleshooting) · [Report a bug](#report-a-bug) · [Privacy](#what-it-reads-and-sends) · [Credits](#credits)
 
@@ -28,7 +28,8 @@ One file, nothing to install.
 
 1. **Turn on the game's log, once.** In the game: **Esc → Account Related → Enable Log**, then log in again.
 2. **Play in borderless or windowed mode.** Exclusive fullscreen can't be captured.
-3. **Run [`tli-helper.exe`](https://github.com/Timer-Lol/TLI-Helper/releases/latest/download/tli-helper.exe)** and open a minigame.
+3. **[Download the helper](https://github.com/Timer-Lol/TLI-Helper/releases/latest).** Run `TLI-Helper-Setup-….exe`, or unzip `TLI-Helper-…-portable.zip` and keep its files together.
+4. **Start TLI Helper** and open a minigame.
 
 The three lights at the bottom of the card tell you it's working:
 
@@ -39,7 +40,7 @@ The three lights at the bottom of the card tell you it's working:
 | **reader** | the last picture was read |
 
 > [!NOTE]
-> The exe isn't code-signed, so Windows may say *"Windows protected your PC"*. Click **More info → Run anyway**. Only download it from this page.
+> The helper isn't code-signed, so Windows may say *"Windows protected your PC"*. Click **More info → Run anyway**. Only download it from this page.
 
 ## What it does
 
@@ -223,7 +224,8 @@ Change any of them on the **Hotkeys** tab: click one, then press the new keys.
 | **The card never reads the screen** | Switch the game to borderless or windowed mode. |
 | **The card disappeared** | By default it shows only while the game is in front. Click the game, or press `Ctrl+Alt+O`. |
 | **A hotkey does nothing** | Another program may be using it. Set a different one on the **Hotkeys** tab. |
-| **Windows or antivirus warns about the exe** | It's unsigned, captures the game window and listens for hotkeys, which some antivirus programs flag. |
+| **Windows or antivirus warns about the helper** | Get the [latest version](https://github.com/Timer-Lol/TLI-Helper/releases/latest): Microsoft Defender wrongly flagged 1.1.2 and 1.1.3. The helper is unsigned, captures the game window and listens for hotkeys, which some antivirus programs flag. If the latest version is flagged too, [open an issue](https://github.com/Timer-Lol/TLI-Helper/issues/new/choose) with the file and the antivirus name. |
+| **It says `tli-assets.bin` is missing** | That's the helper's data file. Keep it in the same folder as `tli-helper.exe`. If it's gone, the helper downloads it again at start, or you can run the setup again. |
 | **The advice or a marker looks wrong** | [Send a bug report](#report-a-bug) while it's on screen. |
 
 ## Report a bug
@@ -248,7 +250,7 @@ For ideas, or if the helper won't start at all, [open an issue](https://github.c
 
 **Goes online only for:**
 
-- **Updates.** At start it asks GitHub for a newer version and downloads it for the next start. Turn this off with **General → Get new versions by itself**.
+- **Updates.** At start it asks GitHub whether there is a newer version. It downloads one only when you click **Update**. Turn the check off with **General → Look for new versions at start**. If its data file `tli-assets.bin` is missing, it downloads that from GitHub too.
 - **Bug reports,** and only when you press **Send report**. A report holds your note and name (if you gave one), pictures of the game window, the log's lines about the minigames, the helper's own timeline and its settings. Windows user and PC names, user folders, e-mail and IP addresses and long ID numbers are removed from the text the helper collects. Your note is sent as you wrote it, and the pictures show whatever is in the game window.
 
 ## Questions
@@ -256,7 +258,9 @@ For ideas, or if the helper won't start at all, [open an issue](https://github.c
 <details>
 <summary><b>How do I update?</b></summary>
 
-You don't have to. A new version is downloaded when the helper starts and runs the next time you open it. **Restart to update** in the control window switches right away.
+The helper tells you when a new version is out. Click **Update** in its window, then **Restart to update**, or just open it again later.
+
+Versions before 1.2.0 download the new one by themselves and switch to it the next time you open them. The first start then takes a little longer, because the helper also downloads its data file.
 
 </details>
 
@@ -277,7 +281,12 @@ It's a fan-made tool, not affiliated with or endorsed by the game's makers. Nobo
 <details>
 <summary><b>How do I remove it?</b></summary>
 
-Quit the helper, then delete `tli-helper.exe` (and any `tli-helper.exe.old` or `.new` beside it) and the `%APPDATA%\TLIHelper` folder.
+Quit the helper first.
+
+- **Installed with the setup:** remove **TLI Helper** in Windows under **Settings → Apps**.
+- **Portable:** delete `tli-helper.exe` and `tli-assets.bin`, and any `.old` or `.new` files beside them.
+
+Your settings and statistics stay in `%APPDATA%\TLIHelper` until you delete that folder.
 
 </details>
 
