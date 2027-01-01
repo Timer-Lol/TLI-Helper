@@ -50,6 +50,8 @@ The three lights at the bottom of the card tell you it's working:
 
 It only advises. You make every click yourself.
 
+**Light on your PC.** It's written in Rust. Over half an hour next to the game it used under 1% of the processor (Ryzen 7 7800X3D) and about 125 MB of memory. It only works harder for a moment while it looks for the best move.
+
 **No data collection.** The helper sends nothing about you or your game unless you press **Send report** yourself. [What it reads and sends](#what-it-reads-and-sends).
 
 <details>
