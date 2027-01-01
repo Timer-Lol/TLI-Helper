@@ -14,7 +14,7 @@ Open a minigame and the card switches to it by itself.
 
 One file, nothing to install.
 
-[Quick start](#quick-start) · [What it does](#what-it-does) · [How it's tested](#how-its-tested) · [Hotkeys](#hotkeys) · [Troubleshooting](#troubleshooting) · [Report a bug](#report-a-bug) · [Privacy](#what-it-reads-and-sends)
+[Quick start](#quick-start) · [What it does](#what-it-does) · [How it's tested](#how-its-tested) · [Hotkeys](#hotkeys) · [Troubleshooting](#troubleshooting) · [Report a bug](#report-a-bug) · [Privacy](#what-it-reads-and-sends) · [Credits](#credits)
 
 <img src="screenshots/helper-window.png" width="640" alt="TLI Helper's window during Vorax: the advised instrument with its alternatives and your minigame scores on the left, settings in tabs on the right">
 
@@ -49,6 +49,8 @@ The three lights at the bottom of the card tell you it's working:
 **Built on real game data.** The rates come from the game's own files, or from recorded runs where the files don't say, and are checked against what really happens in the game. [See the numbers](#how-its-tested).
 
 It only advises. You make every click yourself.
+
+**No data collection.** The helper sends nothing about you or your game unless you press **Send report** yourself. [What it reads and sends](#what-it-reads-and-sends).
 
 <details>
 <summary><b>Tartarus</b></summary>
@@ -248,6 +250,8 @@ For ideas, or if the helper won't start at all, [open an issue](https://github.c
 
 ## What it reads and sends
 
+**It doesn't collect your data.** There is no account, no usage tracking and nothing sent in the background about you or your game.
+
 **Reads:** pictures of the game window, and the game's log (`UE_game.log`).
 
 **Never:** clicks, types, reads the game's memory or changes the game's files.
@@ -293,6 +297,21 @@ Quit the helper, then delete `tli-helper.exe` (and any `tli-helper.exe.old` or `
 This repo holds the releases and this guide. The source code isn't published here.
 
 </details>
+
+## Credits
+
+**Mistville**
+
+- **[mas0ny11](https://www.youtube.com/@mas0ny11)**: helped with the Mistville logs.
+
+**Arcana solver**
+
+- **Arcasti** ([tli-warden](https://github.com/arcasti/tli-warden)): helped with the solver.
+- **Sif** ([tli-tools](https://github.com/WolfDan/tli-tools)): helped with the in-game textures and data.
+- **Members of Ruetoo's Community:**
+  - **Therapist**: a big contribution to fine-tuning the logic.
+  - **LobsterKite**, **Forszaken**, **Hasoon**: suggestions for the logic.
+  - **Radiar**, **BATMAN**: provided normal and special boards.
 
 ---
 
