@@ -46,6 +46,8 @@ The three lights at the bottom of the card tell you it's working:
 | **Arcana** | The tile to move to or the card to play, marked on the board, worked out again after every move |
 | **Mistville** | The next move in a banner above the board, the Cells framed and named, what to take, buy or upgrade, and your odds of finishing the run |
 
+**Built on real game data.** The rates come from the game's own files, or from recorded runs where the files don't say, and are checked against what really happens in the game. [See the numbers](#how-its-tested).
+
 It only advises. You make every click yourself.
 
 <details>
