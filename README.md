@@ -20,7 +20,7 @@ One file, nothing to install.
 
 [Quick start](#quick-start) · [What it does](#what-it-does) · [How it's tested](#how-its-tested) · [Hotkeys](#hotkeys) · [Troubleshooting](#troubleshooting) · [Report a bug](#report-a-bug) · [Privacy](#what-it-reads-and-sends) · [Credits](#credits)
 
-<img src="screenshots/helper-window.png" width="640" alt="TLI Helper's window during Mistville: what to buy from the Trader and your minigame scores on the left, settings in tabs on the right">
+<img src="screenshots/helper-window.png" width="460" alt="TLI Helper's window during Mistville: what to buy from the Trader and your minigame scores on the left, settings in tabs on the right">
 
 </div>
 
@@ -50,6 +50,19 @@ The three lights at the bottom of the card tell you it's working:
 | **Arcana** | The tile to move to or the card to play, marked on the board, worked out again after every move |
 | **Mistville** | The next move in a banner above the board, the Cells framed and named, what to take, buy or upgrade, and your odds of finishing the run |
 
+<table>
+<tr>
+<td width="50%" align="center"><b>Tartarus</b><br><img src="screenshots/tartarus.jpg" width="380" alt="Tartarus: the card says Go to Cell 9 with the alternatives and their scores, and a ring marks Cell 9 on the board"></td>
+<td width="50%" align="center"><b>Arcana</b><br><img src="screenshots/arcana-go.jpg" width="380" alt="An Arcana board with every tile numbered: GO on tile 27, USE DIE on the refill die, YOUR PIECE outlined in cyan"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Mistville</b><br><img src="screenshots/mistville-trader.jpg" width="380" alt="Mistville in the game at a Trader: the banner and the card both say Buy Filth Eater's Wages for 120 Coins, and the card says which other offers to skip"></td>
+<td width="50%" align="center"><b>Vorax</b><br><img src="screenshots/vorax-card.png" width="250" alt="The card during Vorax: the best move, its alternatives, and the log, game and reader lights"></td>
+</tr>
+</table>
+
+<sub>Click a picture to see it bigger. The Arcana one was taken with the standalone <a href="https://github.com/Timer-Lol/Arcana-Helper">Arcana Helper</a>; TLI Helper draws the same marks, with its own card beside them.</sub>
+
 **Light on your PC.** It's written in Rust. Over half an hour next to the game it used under 1% of the processor (Ryzen 7 7800X3D) and about 125 MB of memory. It only works harder for a moment while it looks for the best move.
 
 **No data collection.** The helper sends nothing about you or your game unless you press **Send report** yourself. [What it reads and sends](#what-it-reads-and-sends).
@@ -60,10 +73,6 @@ The three lights at the bottom of the card tell you it's working:
 - Reads the board, works out the best move and marks it.
 - **Thinking** (Tartarus tab): **Quick** (default), **Normal** or **Deep**. More thinking is a little better and slower.
 - When several Warden's Treasures come in a row, give the board a moment between picks.
-
-<img src="screenshots/tartarus-card.png" width="480" alt="The Tartarus card: Go to Cell 9 with two alternatives and their scores, the same card collapsed to a thin bar, and a ring marking Cell 9 on the board">
-
-<sub>The card, the same card collapsed to a thin bar, and the marker on the cell to click.</sub>
 
 </details>
 
@@ -86,6 +95,12 @@ The three lights at the bottom of the card tell you it's working:
 - An icon guide (`Ctrl+Alt+L`) and a card guide (`Ctrl+Alt+K`).
 - The marks need Windows 10 version 2004 or newer.
 
+<img src="screenshots/arcana-play.jpg" width="440" alt="Later on an Arcana board: PLAY over the upgrade card to use, with the tile numbers and gold outlines on the board">
+
+<sub>Later in a board: **PLAY** marks the card to use. A number in a gold circle is a tile that hasn't been read yet.</sub>
+
+**Only play Arcana?** The standalone [Arcana Helper](https://github.com/Timer-Lol/Arcana-Helper/releases/latest) is a separate app with its own window and a **Practice** mode that plays random boards without the game. You don't need it to use TLI Helper.
+
 </details>
 
 <details>
@@ -100,34 +115,9 @@ The three lights at the bottom of the card tell you it's working:
 - **Frames beside the Cells they mean?** Move or resize them on the **Mistville** tab. You can switch each part off there too.
 - The banner and frames need Windows 10 version 2004 or newer. On older Windows the card says it all.
 
-<img src="screenshots/mistville-overlay.png" width="560" alt="The Mistville overlay on a recorded day 15, shown without the game behind it: the banner says Explore row 3, col 3 (Food), that Cell has a yellow frame with CLICK, a Cell still to use has a green frame, and the other Cells have their names and the order planned next">
+<img src="screenshots/mistville-overlay.png" width="300" alt="The Mistville overlay on a recorded day 15, shown without the game behind it: the banner says Explore row 3, col 3 (Food), that Cell has a yellow frame with CLICK, a Cell still to use has a green frame, and the other Cells have their names and the order planned next">
 
-The card, opened at a Trader:
-
-<img src="screenshots/mistville-card.png" width="324" alt="The Mistville card at an open Trader: the day, Sanity and Coins at the top, Buy Scavenger's Boots for 40 Coins, and which of the other offers to skip">
-
-</details>
-
-### Arcana over the game
-
-<img src="screenshots/arcana-go.jpg" width="820" alt="An Arcana board with every tile numbered: GO on tile 27, USE DIE on the refill die, YOUR PIECE outlined in cyan, and the lining-up card on the left">
-
-<sub>**GO** marks the tile to move to and **USE DIE** says how to get there. Your piece is outlined in cyan, and the card on the left helps you line up a board you joined midway.</sub>
-
-<img src="screenshots/arcana-play.jpg" width="820" alt="Later on an Arcana board: PLAY over the upgrade card to use, with the tile numbers and gold outlines on the board">
-
-<sub>Later in a board: **PLAY** marks the card to use. A number in a gold circle is a tile that hasn't been read yet.</sub>
-
-These two pictures were taken with the standalone [Arcana Helper](https://github.com/Timer-Lol/Arcana-Helper). TLI Helper draws the same marks, with its own card beside them.
-
-<details>
-<summary><b>See the standalone Arcana Helper</b></summary>
-
-A separate app just for Arcana, with its own window and a **Practice** mode that plays random boards without the game. You don't need it to use TLI Helper.
-
-<img src="screenshots/arcana-helper-app.jpg" width="820" alt="The standalone Arcana Helper in Practice: the board on the left, life, refill die and hand on the right, and the best move below">
-
-[Get Arcana Helper](https://github.com/Timer-Lol/Arcana-Helper/releases/latest)
+<sub>The marks on a recorded day 15, shown without the game behind them.</sub>
 
 </details>
 
@@ -135,18 +125,18 @@ A separate app just for Arcana, with its own window and a **Practice** mode that
 
 The rules, items and odds come from the game's own data files wherever they hold them, and from recorded runs where they don't. Each minigame is rebuilt from that as a simulator, and the solver plays full runs in it, thousands of them in the bigger tests.
 
-<img src="screenshots/thinking-ahead.png" width="680" alt="Bar charts from simulated runs. Tartarus: 5.6 Chromatics a run without look-ahead, 7.1 with it. Vorax: 35% of runs reach 860,000 without look-ahead, 61% on Thorough. Arcana: 37 chest points a board on Quick, 43 on Normal, 48 on Deep.">
+<img src="screenshots/thinking-ahead.png" width="500" alt="Bar charts from simulated runs. Tartarus: 5.6 Chromatics a run without look-ahead, 7.1 with it. Vorax: 35% of runs reach 860,000 without look-ahead, 61% on Thorough. Arcana: 37 chest points a board on Quick, 43 on Normal, 48 on Deep.">
 
 In Mistville, what you bring along changes your odds a lot:
 
-<img src="screenshots/mistville-supplies.png" width="680" alt="Bar chart of simulated Mistville runs that finish day 15: no supplies 46%, Lunch Box 52%, Relic Pouch 56%, both supplies 62%.">
+<img src="screenshots/mistville-supplies.png" width="500" alt="Bar chart of simulated Mistville runs that finish day 15: no supplies 46%, Lunch Box 52%, Relic Pouch 56%, both supplies 62%.">
 
-What it reads and predicts is also compared with what really happened in the game.
-
-<img src="screenshots/real-game-checks.png" width="680" alt="Bar charts of how often it was right on real runs. Vorax: which step it is 100%, cards on offer 95%, instruments held 97%. Arcana: tiles it was sure of 98%, chests 99.7%, where a move lands 99.3%. Mistville: moves the rules explain 98%.">
+What it reads and predicts is also compared with what really happened in the game. What it read from the screen was right at least 95% of the time in every check.
 
 <details>
 <summary><b>The full numbers</b></summary>
+
+<img src="screenshots/real-game-checks.png" width="500" alt="Bar charts of how often it was right on real runs. Vorax: which step it is 100%, cards on offer 95%, instruments held 97%. Arcana: tiles it was sure of 98%, chests 99.7%, where a move lands 99.3%. Mistville: moves the rules explain 98%.">
 
 **Simulated runs.** ± is the margin of error. In Tartarus, Vorax and Arcana, all players got the same boards.
 
@@ -180,13 +170,11 @@ Arcana's points in this test: purple chest 1, gold 4, red 10, rainbow 25. Mistvi
 | Arcana | The tile a move lands on | 140 of 141 |
 | Mistville | Recorded moves the rules can explain | 3,353 of 3,427 |
 
-**What these numbers don't say.** The first table is simulated play, so your own runs will vary, and a rule the simulator has wrong would shift it. Vorax gets the strictest check: given 300 tries at a recorded round, does the simulator land on *exactly* the board the game produced? Rounds are random, so even perfect rules would manage only about 83%. Version 1.1.1 manages 78.5% on 11,143 cleanly read rounds (58.8% of all 19,732, misread ones included). Tracing the misses turned up one wrong rule, the order in which instruments set each other off. Fixing it gives 79.8%, and that fix isn't in a released version yet. It made no measurable difference to how often simulated runs reach 860,000.
+**What these numbers don't say.** The first table is simulated play, so your own runs will vary, and a rule the simulator has wrong would shift it. Vorax gets the strictest check: given 300 tries at a recorded round, does the simulator land on *exactly* the board the game produced? Rounds are random, so even perfect rules would manage only about 83%. Version 1.1.2 manages 78.5% on 11,143 cleanly read rounds (58.8% of all 19,732, misread ones included). Tracing the misses turned up one wrong rule, the order in which instruments set each other off. Fixing it gives 79.8%, and that fix isn't in a released version yet. It made no measurable difference to how often simulated runs reach 860,000.
 
 </details>
 
 ## The card and the control window
-
-<img src="screenshots/vorax-card.png" width="324" alt="The card during Vorax: the best move, its alternatives, and the log, game and reader lights">
 
 **The card** sits top-right. Drag it anywhere, and use `Ctrl` + mouse wheel over it to change its opacity.
 
