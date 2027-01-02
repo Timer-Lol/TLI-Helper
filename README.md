@@ -318,5 +318,5 @@ This repo holds the releases and this guide. The source code isn't published her
 ---
 
 <div align="center">
-<sub>Vibe coded by Timer · <a href="https://github.com/Timer-Lol/TLI-Helper/releases">All releases</a> · <a href="LICENSE">MIT license</a></sub>
+<sub>Vibe coded by Timer · <a href="https://github.com/Timer-Lol/TLI-Helper/releases">All releases</a> · © Timer, all rights reserved · <a href="LICENSE">License</a></sub>
 </div>
