@@ -304,7 +304,7 @@ This repo holds the releases and this guide. The source code isn't published her
 
 **Mistville**
 
-- **[mas0ny11](https://www.youtube.com/@mas0ny11)**: helped with the Mistville logs.
+- **[mas0ny11](https://www.youtube.com/@mas0ny11)**: helped provide information on the overall minigame logic, and contributed logs.
 
 **Arcana solver**
 
